@@ -1,0 +1,269 @@
+$date
+	Tue Dec 30 19:12:02 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_mul_int4 $end
+$var wire 1 ! valid_out $end
+$var wire 16 " fp16_out [15:0] $end
+$var reg 1 # clk $end
+$var reg 16 $ fp16_in [15:0] $end
+$var reg 4 % int4_in [3:0] $end
+$var reg 1 & rst_n $end
+$var reg 1 ' valid_in $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 16 ( fp16_in [15:0] $end
+$var wire 4 ) int4_in [3:0] $end
+$var wire 1 & rst_n $end
+$var wire 1 ' valid_in $end
+$var wire 11 * mant_fp16 [10:0] $end
+$var wire 4 + abs_int4 [3:0] $end
+$var reg 7 , exp_calc [6:0] $end
+$var reg 16 - fp16_out [15:0] $end
+$var reg 10 . man_out [9:0] $end
+$var reg 4 / msb_pos [3:0] $end
+$var reg 5 0 s1_exp_original [4:0] $end
+$var reg 1 1 s1_is_zero $end
+$var reg 15 2 s1_product [14:0] $end
+$var reg 1 3 s1_res_sign $end
+$var reg 1 4 s1_valid $end
+$var reg 1 ! valid_out $end
+$var integer 32 5 i [31:0] $end
+$upscope $end
+$scope task drive_input $end
+$var reg 16 6 f16 [15:0] $end
+$var reg 4 7 i4 [3:0] $end
+$upscope $end
+$scope task reset_system $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx 7
+bx 6
+bx 5
+x4
+x3
+bx 2
+x1
+bx 0
+bx /
+bx .
+bx -
+bx ,
+b0 +
+b10000000000 *
+b0 )
+b0 (
+0'
+1&
+b0 %
+b0 $
+0#
+bx "
+x!
+$end
+#5000
+04
+1#
+#10000
+0#
+#15000
+0!
+1#
+#20000
+b0 .
+b1110110 ,
+b1111 5
+b0 /
+01
+b0 2
+b0 0
+03
+b0 "
+b0 -
+0&
+0#
+#25000
+1#
+#30000
+0#
+#35000
+1#
+#40000
+1&
+0#
+#45000
+1#
+#50000
+0#
+#55000
+1#
+#60000
+0#
+b11111000000000 6
+b1 7
+#65000
+b11000000000 *
+b1 +
+b11111000000000 $
+b11111000000000 (
+b1 %
+b1 )
+1'
+b10 7
+1#
+#70000
+0#
+#75000
+b1000000000 .
+b1111 ,
+b1010 /
+b1111 5
+b10 +
+b11000000000 2
+b1111 0
+14
+b10 %
+b10 )
+b100000000000000 6
+b1110 7
+1#
+#80000
+0#
+#85000
+b10000 ,
+b1111 5
+b1011 /
+b10000000000 *
+b10 +
+b11111000000000 "
+b11111000000000 -
+1!
+b110000000000 2
+b100000000000000 $
+b100000000000000 (
+b1110 %
+b1110 )
+b11110000000000 6
+b1000 7
+1#
+#90000
+0#
+#95000
+b1000 +
+b0 .
+b10001 ,
+b1111 5
+b1011 /
+b100000000000 2
+b10000 0
+13
+b100001000000000 "
+b100001000000000 -
+b11110000000000 $
+b11110000000000 (
+b1000 %
+b1000 )
+b0 7
+1#
+#100000
+0#
+#105000
+b0 +
+b10010 ,
+b1111 5
+b1101 /
+b1100010000000000 "
+b1100010000000000 -
+b10000000000000 2
+b1111 0
+b0 %
+b0 )
+b100000000000000 6
+b111 7
+1#
+#110000
+0#
+#115000
+b101 ,
+b1111 5
+b0 /
+b111 +
+b0 2
+11
+03
+b1100100000000000 "
+b1100100000000000 -
+b100000000000000 $
+b100000000000000 (
+b111 %
+b111 )
+1#
+#120000
+0#
+#125000
+b1100000000 .
+b10010 ,
+b1100 /
+b1111 5
+b0 "
+b0 -
+b1110000000000 2
+01
+b10000 0
+0'
+1#
+#130000
+0#
+#135000
+04
+b100101100000000 "
+b100101100000000 -
+1#
+#140000
+0#
+#145000
+0!
+1#
+#150000
+0#
+#155000
+1#
+#160000
+0#
+#165000
+1#
+#170000
+0#
+#175000
+1#
+#180000
+0#
+#185000
+1#
+#190000
+0#
+#195000
+1#
+#200000
+0#
+#205000
+1#
+#210000
+0#
+#215000
+1#
+#220000
+0#
+#225000
+1#
